@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LatexOutput",
+  "type": "object",
+  "properties": {
+    "jobId": { "type": "string" },
+    "status": { "type": "string" },
+    "inputFile": { "type": "string" },
+    "outputFiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string" }
+        },
+        "required": ["name", "url"]
+      }
+    }
+  },
+  "required": ["jobId", "status", "inputFile", "outputFiles"]
+}

@@ -1,0 +1,8 @@
+[project]
+name = "latexconverter-saas-python-service"
+version = "0.1.0"
+description = "Python OCR/AI service skeleton for LatexConverter SaaS"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

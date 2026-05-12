@@ -1,0 +1,41 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Java / Maven
+Backend/target/
+Backend/.mvn/
+
+# Node
+Frontend/node_modules/
+Frontend/dist/
+
+# Python
+PythonService/.venv/
+PythonService/__pycache__/
+PythonService/.pytest_cache/
+PythonService/**/*.pyc
+
+# Storage artifacts
+Storage/uploads/*
+Storage/outputs/*
+Storage/temp/*
+Storage/logs/*
+!Storage/**/.gitkeep
+
+# Docker
+*.pid
